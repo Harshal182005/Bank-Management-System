@@ -10,5 +10,17 @@
             "phoneNo": "1234567890",
             "address": "pune"
         }
+    },
+    {
+        "account_number": 2,
+        "account_type": "Savings",
+        "balance": 10000.0,
+        "customer": {
+            "custId": 2,
+            "name": "sahil",
+            "age": 21,
+            "phoneNo": "123456",
+            "address": "pune"
+        }
     }
 ]
